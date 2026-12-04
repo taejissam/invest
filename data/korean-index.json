@@ -1,19 +1,19 @@
 {
-  "updatedAt": 1796338556917,
+  "updatedAt": 1796367783753,
   "indices": {
     "kosdaq": {
-      "price": 756.13,
-      "previous": 732.2,
-      "changePct": 3.27,
-      "updatedAt": 1796296500000,
+      "price": 711.39,
+      "previous": 756.13,
+      "changePct": -5.92,
+      "updatedAt": 1796367780000,
       "points": [
         {
-          "time": 1796210100000,
-          "value": 732.2
+          "time": 1796281380000,
+          "value": 756.13
         },
         {
-          "time": 1796296500000,
-          "value": 756.13
+          "time": 1796367780000,
+          "value": 711.39
         }
       ],
       "mode": "naver",
@@ -22,18 +22,18 @@
       "official": true
     },
     "kospi": {
-      "price": 5518.27,
-      "previous": 5348.860000000001,
-      "changePct": 3.17,
-      "updatedAt": 1796296500000,
+      "price": 5241.55,
+      "previous": 5518.27,
+      "changePct": -5.01,
+      "updatedAt": 1796367720000,
       "points": [
         {
-          "time": 1796210100000,
-          "value": 5348.860000000001
+          "time": 1796281320000,
+          "value": 5518.27
         },
         {
-          "time": 1796296500000,
-          "value": 5518.27
+          "time": 1796367720000,
+          "value": 5241.55
         }
       ],
       "mode": "naver",
