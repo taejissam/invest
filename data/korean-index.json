@@ -1,26 +1,6 @@
 {
-  "updatedAt": 1798145928391,
+  "updatedAt": 1798160960391,
   "indices": {
-    "kosdaq": {
-      "price": 737.23,
-      "previous": 740.53,
-      "changePct": -0.45,
-      "updatedAt": 1798110900000,
-      "points": [
-        {
-          "time": 1798024500000,
-          "value": 740.53
-        },
-        {
-          "time": 1798110900000,
-          "value": 737.23
-        }
-      ],
-      "mode": "naver",
-      "isLive": false,
-      "source": "Naver Finance",
-      "official": true
-    },
     "kospi": {
       "price": 5246.43,
       "previous": 5223.4400000000005,
@@ -34,6 +14,26 @@
         {
           "time": 1798110900000,
           "value": 5246.43
+        }
+      ],
+      "mode": "naver",
+      "isLive": false,
+      "source": "Naver Finance",
+      "official": true
+    },
+    "kosdaq": {
+      "price": 737.23,
+      "previous": 740.53,
+      "changePct": -0.45,
+      "updatedAt": 1798110900000,
+      "points": [
+        {
+          "time": 1798024500000,
+          "value": 740.53
+        },
+        {
+          "time": 1798110900000,
+          "value": 737.23
         }
       ],
       "mode": "naver",
